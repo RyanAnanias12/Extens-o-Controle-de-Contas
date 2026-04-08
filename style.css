@@ -1,0 +1,47 @@
+body {
+    font-family: Arial;
+    background: #111;
+    color: #fff;
+    margin: 0;
+    padding: 10px;
+}
+
+.container {
+    width: 320px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+input, select, button {
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+}
+
+button {
+    cursor: pointer;
+    background: #2ecc71;
+    color: white;
+}
+
+.card {
+    background: #222;
+    padding: 10px;
+    margin: 5px 0;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 8px;
+}
+
+.card.pago {
+    opacity: 0.6;
+    border-left: 4px solid green;
+}
